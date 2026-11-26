@@ -22,7 +22,7 @@ I am particularly interested in applying data science, machine learning and stat
 
 ## Featured Projects
 
-- **Ligue 1 Match Prediction** — Machine learning applied to football match outcomes.
+- - **[Ligue 1 Match Prediction](https://github.com/rapherz16/ligue-1-match-prediction)** — Machine learning applied to football match outcomes.
 - **Football Market Value Prediction** — Predictive modeling of player market values.
 - **EventTrip** — Sports travel data collection and workflow automation.
 
